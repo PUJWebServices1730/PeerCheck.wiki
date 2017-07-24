@@ -18,6 +18,8 @@ I chose the emphases of software construction and computer graphics because they
 - Python
 - JavaScript
 - Sass, Pug
+- PHP
+- SQL
 
 ### Sebastian Bobadilla Zubieta ([kaykos](https://github.com/kaykos))
 
