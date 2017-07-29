@@ -36,6 +36,9 @@ I chose the emphases of software construction and computer graphics because they
 
 
 ### Sergio Forero Gómez ([sergioforerogomez](https://github.com/sergioforerogomez))
+
+![Sergio Forero Gómez](https://drive.google.com/open?id=0B-VZ8tvb4B54bkdOemtZRmw0Q0k)
+
 Hi.
 I'm Sergio, a 8th semester student of System Engineering at Pontificia Universidad Javeriana. I like to manage, design and program software since I entered to the univerisity. My current emphasis is 'software construction', and I've made my complementary signatures in business administration. Related to my life, I've been learning english and french, I like to play soccer, go to the gym, watch series, and sometimes play video games.
 
