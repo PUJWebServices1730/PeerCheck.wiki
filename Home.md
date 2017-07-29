@@ -31,9 +31,14 @@ I chose the emphases of software construction and computer graphics because they
 - SQL
 
 ### Sebastian Bobadilla Zubieta ([kaykos](https://github.com/kaykos))
+8th semester systems engineering student taking the software construction emphasis. Interested in back end development for the creation of meaningful solutions. Currently I'm learning Japanese and enjoy playing piano.
 
 #### Programming languages
 
+- C++
+- Java
+- Python
+- SQL
 
 ### Sergio Forero Gómez ([sergioforerogomez](https://github.com/sergioforerogomez))
 
