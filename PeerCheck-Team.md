@@ -1,4 +1,4 @@
-<img src="https://via.placeholder.com/500x280">
+<img src="https://via.placeholder.com/500x280" width="100%">
 
 ## David Villamizar Lizcano ([davl3232](https://github.com/davl3232))
 
