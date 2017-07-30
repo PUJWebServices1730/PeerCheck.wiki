@@ -1,3 +1,5 @@
+<img src="https://via.placeholder.com/500x280">
+
 ## David Villamizar Lizcano ([davl3232](https://github.com/davl3232))
 
 I'm a 9th semester Systems Engineering student. I have interest in Computer Graphics, Web Development, Game Development and Software Architecture. I enjoy programming, video games, graphic design, tennis and learning stuff.
