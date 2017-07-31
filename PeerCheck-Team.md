@@ -40,7 +40,7 @@ Systems engineering student in 8th semester. I like web development, programming
 
 ## Sergio Forero Gómez ([sergioforerogomez](https://github.com/sergioforerogomez))
 
-I'm Sergio, a 8th semester student of System Engineering at Pontificia Universidad Javeriana. I like to manage, design and program software since I entered to the univerisity. My current emphasis is 'software construction', and I've made my complementary signatures in business administration. Related to my life, I've been learning english and french, I like to play soccer, go to the gym, watch series, and sometimes play video games.
+I'm Sergio, a 8th semester student of System Engineering. I like to manage, design and program software since I entered to the univerisity. My current emphasis is 'software construction', and I've made my complementary signatures in business administration. Related to my life, I've been learning english and french, I like to play soccer, go to the gym, watch series, and sometimes play video games.
 
 ### Programming languages
 Despite not knowing the following languages in a perfect way, during my life I've made at least a project using each one of them:
