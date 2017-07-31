@@ -5,4 +5,4 @@ This software system will be a Web Publishing System for a local editor of a reg
 More specifically, this system is designed to allow an editor to manage and communicate with a group of reviewers and authors to publish articles to a public website. The software will facilitate communication between authors, reviewers, and the editor via E-Mail. Preformatted reply forms are used in every stage of the articles’ progress through the system to provide a uniform review process; the location of these forms is configurable via the application’s maintenance options. The system also contains a relational database containing a list of Authors, Reviewers, and Articles.
 
 ### [PeerCheck Team](https://github.com/PUJWebServices1730/PeerCheck/wiki/PeerCheck-Team)
-### [Delivers](https://github.com/PUJWebServices1730/PeerCheck/wiki/Delivers)
+### [Deliverables](https://github.com/PUJWebServices1730/PeerCheck/wiki/Delivers)
